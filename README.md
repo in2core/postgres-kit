@@ -167,7 +167,7 @@ pool.withConnection { conn in
 
 ### Pooled query pipelining
 
-This branch pins the `in2core/postgres-nio` fork for pipelining and the `waitForReadyForQuery()` API. For Fluent integration, use the matching `codex/query-pipelining` branch of `in2core/fluent-postgres-driver`.
+This branch pins the `in2core/postgres-nio` fork for pipelining and the `waitForReadyForQuery()` API. For Fluent integration, use the matching `in2core` branch of `in2core/fluent-postgres-driver`.
 
 Configure the physical connection count and the maximum number of concurrent independent statements separately. Use the same pool for every handle in a database driver and shut it down before stopping the event loops.
 

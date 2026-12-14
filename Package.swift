@@ -13,7 +13,7 @@ let package = Package(
         .library(name: "PostgresKit", targets: ["PostgresKit"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/in2core/postgres-nio.git", revision: "3fa378323aaa51e2e19485984a4f3f7f518a1dc0"),
+        .package(url: "https://github.com/in2core/postgres-nio.git", revision: "bb52382d2be6939e45427967d92e1493e9e91556"),
         .package(url: "https://github.com/vapor/sql-kit.git", from: "3.34.0"),
         .package(url: "https://github.com/vapor/async-kit.git", from: "1.21.0"),
         .package(url: "https://github.com/apple/swift-log.git", from: "1.14.0")
